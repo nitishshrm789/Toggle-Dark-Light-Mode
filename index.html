@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toggle Dark Light Mode</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header with Toggle Button -->
+        <header class="header">
+            <h1>Toggle Dark Light Mode</h1>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                <span class="toggle-icon">🌙</span>
+            </button>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main">
+            <section class="card">
+                <h2>Welcome!</h2>
+                <p>Click the button in the top right corner to toggle between light and dark mode. Your preference will be saved automatically.</p>
+            </section>
+
+            <section class="card">
+                <h3>Features</h3>
+                <ul>
+                    <li>✨ Smooth theme transitions</li>
+                    <li>💾 Persistent theme selection (saved in localStorage)</li>
+                    <li>🎨 Beautiful color schemes</li>
+                    <li>♿ Fully accessible design</li>
+                </ul>
+            </section>
+
+            <section class="card">
+                <h3>How It Works</h3>
+                <p>The theme preference is stored in your browser's localStorage. This means when you return to the site, it will remember your theme choice. The toggle button updates the <code>data-theme</code> attribute on the HTML element.</p>
+            </section>
+
+            <section class="card">
+                <h3>Color Palette</h3>
+                <div class="color-grid">
+                    <div class="color-box" style="background-color: var(--primary-color);">Primary</div>
+                    <div class="color-box" style="background-color: var(--secondary-color);">Secondary</div>
+                    <div class="color-box" style="background-color: var(--accent-color);">Accent</div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2025 Dark Light Mode Toggle. Built with HTML, CSS & JavaScript.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
